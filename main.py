@@ -8,7 +8,7 @@ import models, schemas, services
 Base.metadata.create_all(bind=engine)
 
 app = FastAPI(
-    title="Fintech Currency Exchange & Auditing Engine",
+    title="Currency Exchange & Auditing Engine",
     description="REST API providing high-precision currency conversion, automated rate caching, and audit trails.",
     version="1.0.0"
 )
